@@ -1,0 +1,7 @@
+streamlit
+groq
+SpeechRecognition
+gTTS
+pymupdf
+python-docx
+python-dotenv
